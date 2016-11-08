@@ -24,7 +24,7 @@ Then initialize the **ReverseGeoCoder** class with
 
 This is the basic way of how the code actually works in the original library.
 
-**The modification comes here**
+## **The modification comes here**
 
 You can use KDTreeGeoCoder class that will run a async task for you and do all the converting tasks, providing you with a clean dialog and a string address.
 
